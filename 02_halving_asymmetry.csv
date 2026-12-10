@@ -1,0 +1,7 @@
+halving,periodo,dias_observados,precio_inicio_usd,precio_fin_usd,retorno_total_pct,retorno_diario_prom_pct,volatilidad_diaria_pct,volumen_diario_prom_musd
+Halving 2 (2016),1. Pre-Halving (-365d a -1d),365,286.61,664.0,131.67,0.292,3.01,4.32
+Halving 2 (2016),2. Post-Halving (0d a +365d),366,652.54,2502.28,283.47,0.415,3.19,10.45
+Halving 3 (2020),1. Pre-Halving (-365d a -1d),365,6974.35,8731.17,25.19,0.162,4.56,12134115518.68
+Halving 3 (2020),2. Post-Halving (0d a +365d),366,8571.98,56763.7,562.2,0.575,3.56,13779350078.14
+Halving 4 (2024),1. Pre-Halving (-365d a -1d),365,27254.0,63821.0,134.17,0.253,2.44,9645398682.08
+Halving 4 (2024),2. Post-Halving (0d a +365d),366,64990.0,85198.0,31.09,0.114,2.67,9938297865.03
